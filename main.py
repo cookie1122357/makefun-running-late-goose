@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "I got trapped in a rogue IKEA display kitchen and the staff "
-    "legally adopted me before I could find the exit."
+    "A municipal goose mistook my briefcase for a diplomatic pouch, and "
+    "I had to negotiate its release through a hedge with one breadstick "
+    "and no interpreter."
 )
 LIMIT = 200
 
